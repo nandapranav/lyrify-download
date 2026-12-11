@@ -1,5 +1,7 @@
 # Lyrify
 
+**Website:** https://lyrify-app.vercel.app
+
 Turns whatever your Mac is playing into an animated lyric show: scattered kinetic words in
 album-art colors, a liquid blob that kicks with the bass, song-themed animations, and the
 matching YouTube video.
