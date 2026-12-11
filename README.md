@@ -16,6 +16,10 @@ Works with Apple Music, Spotify, YouTube Music and YouTube.
 
 Needs an Apple silicon Mac. Built and tested on macOS 27 only.
 
+## Windows (beta)
+[Download the Windows beta](https://github.com/nandapranav/lyrify-download/releases/download/v1.0-windows-beta/Lyrify-Windows-beta.zip). It has not been tested on a Windows PC yet. Instructions are in the zip.
+There is no automatic YouTube video there: copy a video link and press `V`.
+
 ## Permissions
 - **System audio:** measures loudness so the visuals move. Nothing is recorded.
 - **Control Google Chrome:** finds the YouTube tab you are playing, to show the same video.
