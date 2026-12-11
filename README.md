@@ -14,8 +14,8 @@ Works with Apple Music, Spotify, YouTube Music and YouTube.
 3. The app is not notarized by Apple, so macOS blocks the first launch. Open System Settings →
    Privacy & Security and choose **Open Anyway**.
 
-If macOS says it can't check Lyrify or moves it to the Trash, install from Terminal instead (this skips
-the browser-download check, because Apple hasn't reviewed the app):
+The easiest way is Terminal (it skips the browser-download check, because Apple hasn't reviewed the app). The site's
+Download button shows this line ready to paste:
 ```
 curl -L -o /tmp/Lyrify.zip https://github.com/nandapranav/lyrify-download/releases/latest/download/Lyrify.zip && ditto -x -k /tmp/Lyrify.zip /Applications && open /Applications/Lyrify.app
 ```
