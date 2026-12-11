@@ -2,7 +2,7 @@
 
 **Website:** https://lyrify-app.vercel.app
 
-Turns whatever your Mac is playing into an animated lyric show: scattered kinetic words in
+Karaoke and live lyrics for whatever your Mac is playing, as an animated show: scattered kinetic words in
 album-art colors, a liquid blob that kicks with the bass, song-themed animations, and the
 matching YouTube video.
 
@@ -17,8 +17,14 @@ Works with Apple Music, Spotify, YouTube Music and YouTube.
 Needs an Apple silicon Mac. Built and tested on macOS 27 only.
 
 ## Windows (beta)
-[Download the Windows beta](https://github.com/nandapranav/lyrify-download/releases/download/v1.0-windows-beta/Lyrify-Windows-beta.zip). It has not been tested on a Windows PC yet. Instructions are in the zip.
+[Download the Windows beta](https://github.com/nandapranav/lyrify-download/releases/download/v1.1-windows-beta/Lyrify-Windows-beta.zip). It has not been tested on a Windows PC yet. Instructions are in the zip.
 There is no automatic YouTube video there: copy a video link and press `V`.
+
+## Karaoke and your own lyrics
+- **Karaoke** (`K`): the words ahead of time, a countdown, one singer, everyone, or take turns.
+  It turns the music down; it does not remove the singer's voice.
+- **Add / fix**: pick another version, or paste the words and tap along to time them. Saved on your computer.
+- **Share with everyone** publishes your lyrics to LRCLIB, so others playing that song get them.
 
 ## Permissions
 - **System audio:** measures loudness so the visuals move. Nothing is recorded.
@@ -29,9 +35,11 @@ There is no automatic YouTube video there: copy a video link and press `V`.
 - Keywords go to [Openverse](https://openverse.org) for background photos.
 - With translation on, lyric lines your Mac can't translate go to MyMemory.
 - Videos play in YouTube's embedded player.
+- The app reads a small list of song fixes from this project's GitHub page.
+- Nothing you add is uploaded unless you press **Share with everyone**.
 
 ## Controls
-`L` full lyrics (click a line to fix timing) · `T` translation · `V` video · `D` dancers ·
+`K` karaoke · `L` full lyrics (click a line to fix timing) · `T` translation · `V` video · `D` dancers ·
 `F` full screen · `G` glass · `[` `]` nudge timing · the **Customize** button for styles.
 
 ## Caveats

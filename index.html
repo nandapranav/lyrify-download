@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lyrify: your music, as a lyric show on your Mac</title>
-<meta name="description" content="Lyrify turns what you're playing in Apple Music, Spotify or YouTube into moving lyrics in your album's colours. Free for Apple silicon Macs.">
-<meta property="og:title" content="Lyrify: see your music">
-<meta property="og:description" content="Moving lyrics in your album's colours. Free for Apple silicon Macs.">
+<title>Lyrify: karaoke and live lyrics for whatever you play</title>
+<meta name="description" content="Karaoke and moving lyrics for what you play in Apple Music, Spotify or YouTube. Add any song that's missing. Free for Apple silicon Macs.">
+<meta property="og:title" content="Lyrify: sing your music">
+<meta property="og:description" content="Karaoke and live lyrics for whatever you play. Free for Apple silicon Macs.">
 <meta property="og:url" content="https://lyrify-app.vercel.app/">
 <link rel="canonical" href="https://lyrify-app.vercel.app/">
 <meta property="og:image" content="https://lyrify-app.vercel.app/img/share.jpg">
@@ -62,16 +62,16 @@
 <nav>
   <a class="brand" href="#"><img src="img/icon.png" alt="">Lyrify</a>
   <div class="links">
-    <a href="#features">Features</a><a href="#install">Install</a><a href="#privacy">Privacy</a>
+    <a href="#karaoke">Karaoke</a><a href="#features">Features</a><a href="#install">Install</a><a href="#privacy">Privacy</a>
     <a class="btn" href="https://github.com/nandapranav/lyrify-download/releases/latest/download/Lyrify.zip">Download</a>
   </div>
 </nav>
 
 <header>
-  <h1><span>See</span> <span>your</span> <span>music.</span></h1>
-  <p class="sub">Play anything. Lyrify finds the lyrics and turns them into a show: huge moving words in your album’s colours, liquid glass that kicks with the bass. It’s the coolest way to hear a song you thought you knew.</p>
+  <h1><span>Sing</span> <span>your</span> <span>music.</span></h1>
+  <p class="sub">Karaoke for whatever you play. Lyrify finds the lyrics and turns them into a show: huge moving words in your album’s colours, liquid glass that kicks with the bass. Missing a song? Add it yourself in about one play-through.</p>
   <a class="btn" href="https://github.com/nandapranav/lyrify-download/releases/latest/download/Lyrify.zip">Download for Mac</a>
-  <p class="fine">Version 1.0 · Free · Apple silicon Macs · Windows version coming</p>
+  <p class="fine">Version 1.1 · Free · Apple silicon Macs · Windows version coming</p>
   <p class="fine">Reading this on a phone? Open lyrify-app.vercel.app on your Mac to download. There’s no iPhone or iPad app.</p>
   <img class="shot hero-shot" src="img/hero.jpg" width="1800" height="1069" alt="Lyrify showing a lyric line in large scattered words beside a glowing crescent moon">
   <div class="works"><span>Apple Music</span><span>Spotify</span><span>YouTube Music</span><span>YouTube</span><span>+ players in Now Playing</span></div>
@@ -83,6 +83,20 @@
     <div class="card"><h3>It hears what’s on</h3><p>Lyrify follows your Mac’s Now Playing, so there’s nothing to connect and no account. If your player shows up there, Lyrify can follow it.</p></div>
     <div class="card"><h3>It fetches the lyrics</h3><p>Time-synced lyrics arrive automatically from LRCLIB, an open lyrics database, matched to the song and its length.</p></div>
     <div class="card"><h3>It puts on the show</h3><p>Each line lands in time, with colours, motion and animation chosen for that song.</p></div>
+  </div>
+</section>
+
+<section id="karaoke" class="row flip">
+  <div><h2>One click, it’s karaoke.</h2><p>See the next lines before they arrive, with a countdown after the breaks. Sing solo, all together, or take turns with a colour for each person. Lyrify turns the music down while you sing (it doesn’t remove the original voice).</p></div>
+  <img class="shot" src="img/karaoke.jpg" width="1800" height="1069" loading="lazy" alt="Karaoke view with the current line filling in and the next singers’ lines below">
+</section>
+
+<section id="add">
+  <h2>Any song you can play, you can sing.</h2>
+  <div class="grid">
+    <div class="card"><h3>Missing? Add it</h3><p>Paste the words and tap Space as each line starts. Or paste a timed .lrc file.</p></div>
+    <div class="card"><h3>Wrong? Fix it</h3><p>Pick a different version, retime it, or click the line you hear.</p></div>
+    <div class="card"><h3>Share it</h3><p>Choose to publish your timing to LRCLIB, and others playing that song get it too.</p></div>
   </div>
 </section>
 
@@ -104,7 +118,7 @@
     <div class="card"><h3>Fix timing with a click</h3><p>Open the full lyrics, click the line you hear, and Lyrify remembers it for that song.</p></div>
     <div class="card"><h3>Moves with the bass</h3><p>A liquid blob, sparks, dancers and sound bars react to what your Mac is playing.</p></div>
     <div class="card"><h3>See-through glass</h3><p>Let your desktop show through, or switch to a solid stage for full screen.</p></div>
-    <div class="card"><h3>Keyboard friendly</h3><p><kbd>L</kbd> lyrics, <kbd>T</kbd> translate, <kbd>V</kbd> video, <kbd>F</kbd> full screen.</p></div>
+    <div class="card"><h3>Keyboard friendly</h3><p><kbd>K</kbd> karaoke, <kbd>L</kbd> lyrics, <kbd>T</kbd> translate, <kbd>V</kbd> video, <kbd>F</kbd> full screen.</p></div>
   </div>
 </section>
 
@@ -120,7 +134,7 @@
 <section id="privacy">
   <h2>What leaves your Mac.</h2>
   <div class="grid">
-    <div class="card"><h3>To find lyrics</h3><p>The song title and artist go to LRCLIB, a free lyrics database. Not every song is in it.</p></div>
+    <div class="card"><h3>To find lyrics</h3><p>The song title and artist go to LRCLIB, a free lyrics database, and Lyrify reads a small list of fixes from GitHub. What you add stays on your computer unless you choose Share.</p></div>
     <div class="card"><h3>For backgrounds</h3><p>A few keywords go to Openverse to find openly licensed photos.</p></div>
     <div class="card"><h3>For translation</h3><p>Only when it’s on: lines your Mac can’t translate go to MyMemory. Sound is measured on your Mac and never recorded.</p></div>
   </div>
