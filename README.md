@@ -24,7 +24,7 @@ An app that is already installed but blocked: `xattr -dr com.apple.quarantine /A
 Needs an Apple silicon Mac. Built and tested on macOS 27 only.
 
 ## Windows (beta)
-[Download the Windows beta](https://github.com/nandapranav/lyrify-download/releases/download/v1.2-windows-beta/Lyrify-Windows-beta.zip). It has not been tested on a Windows PC yet. Instructions are in the zip.
+[Download the Windows beta](https://github.com/nandapranav/lyrify-download/releases/download/v1.3-windows-beta/Lyrify-Windows-beta.zip). It has not been tested on a Windows PC yet. Instructions are in the zip.
 There is no automatic YouTube video there: copy a video link and press `V`.
 
 ## Karaoke and your own lyrics
